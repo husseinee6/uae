@@ -1,0 +1,600 @@
+[
+  {
+    "query": "24/7 car recovery service",
+    "image_info": {
+      "url": "https://24hrtowing.net/wp-content/uploads/2025/04/24-hour-towing-2024-06-03.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 343342,
+      "width": 1600,
+      "height": 1200,
+      "total_pixels": 1920000,
+      "basic_score": 0.7894734880098436,
+      "file_name": "24-hour-car-recovery-towing-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image is a perfect match for the search query and prompt, as it explicitly features a tow truck with '24 HOUR TOWING AND RECOVERY' printed on its side. The photo is clear, well-lit, and professionally composed without any digital watermarks.",
+      "file_name": "24-hour-car-recovery-towing-truck.jpg",
+      "caption": "A side profile of a blue flatbed tow truck branded with '24 HOUR TOWING AND RECOVERY' and colorful flame decals, parked in an industrial area under a bright sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "24/7 car recovery service",
+    "image_info": {
+      "url": "http://img1.wsimg.com/isteam/ip/ae812a41-e970-4587-a5e4-224ecbbd209d/legacy/dsc00061_sk4x.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 63138,
+      "width": 640,
+      "height": 480,
+      "total_pixels": 307200,
+      "basic_score": 0.7927162568629186,
+      "file_name": "24-hour-car-recovery-service-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is a direct match for the search query, showing a service vehicle with '24 Hour TOWING & RECOVERY' clearly visible. The text and graphics are sharp and legible, though the shot is a tight close-up of the vehicle's side rather than a full scene.",
+      "file_name": "24-hour-car-recovery-service-truck.jpg",
+      "caption": "Close-up of a red professional towing and recovery truck featuring 24-hour service branding, a clock icon, and contact information.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "24/7 car recovery service",
+    "image_info": {
+      "url": "https://24hrtowing.net/wp-content/uploads/2025/04/24-hour-towing-2024-06-03-13-transparent-removebg-preview.png",
+      "img_format": "PNG",
+      "mode": "P",
+      "file_size": 90859,
+      "width": 500,
+      "height": 500,
+      "total_pixels": 250000,
+      "basic_score": 0.7675038650694208,
+      "file_name": "blue-24-hour-car-recovery-tow-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 75.0,
+      "watermark_score": 100.0,
+      "overall_score": 80.0,
+      "explanation": "The image is perfectly relevant to the query, as the tow truck explicitly features a '24 Hour Towing and Recovery' logo on the door. The image has had its background removed, which makes it versatile for graphic design, though the masking is slightly rough in some areas. Clarity is sufficient for web use.",
+      "file_name": "blue-24-hour-car-recovery-tow-truck.jpg",
+      "caption": "A professional blue flatbed tow truck carrying a white SUV, with '24 Hour Towing and Recovery' branding visible on the side door.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "24/7 car recovery service",
+    "image_info": {
+      "url": "https://www.oaklawntowingexperts.com/uploads/1/2/7/7/127757802/24-hour-towing-oak-lawn-il_orig.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 91904,
+      "width": 1036,
+      "height": 800,
+      "total_pixels": 828800,
+      "basic_score": 0.9209257716837139,
+      "file_name": "24-7-emergency-service-sign.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 65.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 75.0,
+      "explanation": "The image clearly displays '24/7' and 'EMERGENCY SERVICE', which aligns with the core nature of a car recovery business. However, it is a generic graphic and lacks specific imagery related to vehicles or towing, which would make it more relevant to the specific 'car recovery' query.",
+      "file_name": "24-7-emergency-service-sign.jpg",
+      "caption": "A bold graphic design featuring the numbers '24/7' in black above a yellow 'EMERGENCY SERVICE' banner, set against a red circular clock-inspired background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Flatbed tow truck transporting vehicle",
+    "image_info": {
+      "url": "https://www.reliableguystowing.com/wp-content/uploads/2023/11/White-flatbed-tow-truck-hauling-a-white-sedan-in-Saint-Louis-MO.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 246979,
+      "width": 1280,
+      "height": 853,
+      "total_pixels": 1091840,
+      "basic_score": 0.946790674248492,
+      "file_name": "flatbed-tow-truck-transporting-white-car.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, showing a white flatbed tow truck transporting a white sedan on a highway. The image is clear, well-composed, and free of any watermarks.",
+      "file_name": "flatbed-tow-truck-transporting-white-car.jpg",
+      "caption": "A high-angle rear view of a white flatbed tow truck transporting a white sedan along a multi-lane highway.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Flatbed tow truck transporting vehicle",
+    "image_info": {
+      "url": "https://eastcoasttowing.com/wp-content/uploads/2024/04/IMG_5033.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 245128,
+      "width": 1008,
+      "height": 756,
+      "total_pixels": 762048,
+      "basic_score": 0.9274610276042168,
+      "file_name": "flatbed-tow-truck-transporting-vintage-pickup.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt, showing a flatbed tow truck actively transporting a vintage vehicle. The image is clear, well-composed, and of high professional quality without any intrusive watermarks.",
+      "file_name": "flatbed-tow-truck-transporting-vintage-pickup.jpg",
+      "caption": "A vibrant blue and yellow East Coast Towing flatbed tow truck carries a matte black vintage pickup truck on its bed under a clear blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Flatbed tow truck transporting vehicle",
+    "image_info": {
+      "url": "https://www.hawkinstowingservice.com/wp-content/uploads/2023/05/flatbed-towing-service.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 84631,
+      "width": 800,
+      "height": 450,
+      "total_pixels": 360000,
+      "basic_score": 0.8124884097835363,
+      "file_name": "flatbed-tow-truck-transporting-white-car.jpg_c0"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image perfectly matches the search query and prompt, showing a flatbed tow truck in the process of transporting a white vehicle on a highway. The image is clear, well-lit, and lacks any watermarks. The vehicle on the back appears to be a generic model, which is ideal for broad commercial use without branding conflicts.",
+      "file_name": "flatbed-tow-truck-transporting-white-car.jpg",
+      "caption": "A white flatbed tow truck transporting a white sedan on an open highway under a clear blue sky during the day.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Emergency car breakdown recovery",
+    "image_info": {
+      "url": "https://www.ers.com/assets/img/photos/INTRO_BREAKDOWN.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 1314790,
+      "width": 1280,
+      "height": 800,
+      "total_pixels": 1024000,
+      "basic_score": 0.9404854699862846,
+      "file_name": "emergency-car-breakdown-recovery-roadside.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly illustrates a roadside breakdown recovery scene. It features a car and a tow truck with its ramp deployed, directly matching the search query and prompt. The photography is professional with a shallow depth of field focusing on the car's wheel, and there are no visible watermarks.",
+      "file_name": "emergency-car-breakdown-recovery-roadside.jpg",
+      "caption": "A white car parked on the shoulder of a road next to the lowered ramp of a recovery tow truck, ready for transport after a breakdown.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Emergency car breakdown recovery",
+    "image_info": {
+      "url": "https://static.wixstatic.com/media/1233da_bae6216eafd4483c92e7c913d1bd937b~mv2.png/v1/fill/w_664,h_454,al_c,lg_1,q_85,enc_avif,quality_auto/1233da_bae6216eafd4483c92e7c913d1bd937b~mv2.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 568236,
+      "width": 664,
+      "height": 454,
+      "total_pixels": 301456,
+      "basic_score": 0.8300369852355922,
+      "file_name": "emergency-car-breakdown-recovery-tow-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is a perfect match for the search query and prompt. it clearly shows a white car being transported on a flatbed tow truck, which is the standard procedure for emergency breakdown recovery. The image is sharp, well-lit, and professionally composed with no watermarks.",
+      "file_name": "emergency-car-breakdown-recovery-tow-truck.jpg",
+      "caption": "A high-angle shot of a white sedan being transported on a flatbed tow truck along a highway, illustrating professional roadside assistance and emergency vehicle recovery.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Emergency car breakdown recovery",
+    "image_info": {
+      "url": "https://www.bestroadsideservice.com/wp-content/uploads/2021/10/httpswww.bestroadsideservice.comroadside-breakdown-cover.png",
+      "img_format": "PNG",
+      "mode": "P",
+      "file_size": 244836,
+      "width": 880,
+      "height": 587,
+      "total_pixels": 516560,
+      "basic_score": 0.8669133872913302,
+      "file_name": "man-inspecting-car-breakdown-roadside.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is highly relevant to the search query, depicting a man inspecting his car's engine after a roadside breakdown. The clarity is excellent, with no visible watermarks, making it very suitable for professional use.",
+      "file_name": "man-inspecting-car-breakdown-roadside.jpg",
+      "caption": "A man in a grey blazer and jeans stands on the side of a road, looking under the open hood of a black sedan during a car breakdown at dusk.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Emergency car breakdown recovery",
+    "image_info": {
+      "url": "https://bozemanroadrescue.com/wp-content/uploads/2024/06/Car-Breakdown-Roadside-Assistance.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 104435,
+      "width": 700,
+      "height": 469,
+      "total_pixels": 328300,
+      "basic_score": 0.8051028897685644,
+      "file_name": "roadside-emergency-car-breakdown-tire-change.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 82.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is a perfect match for the search query and prompt, showing a roadside recovery professional in high-visibility gear actively changing a tire on a vehicle. The clarity is good for a documentary-style photo, and there are no distracting watermarks.",
+      "file_name": "roadside-emergency-car-breakdown-tire-change.jpg",
+      "caption": "A roadside assistance worker in a high-visibility lime green and black rescue uniform uses an impact wrench to change a tire on a white pickup truck.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional car recovery tow truck service",
+    "image_info": {
+      "url": "https://opseon.com/services_images/1150649329.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 233171,
+      "width": 1280,
+      "height": 960,
+      "total_pixels": 1228800,
+      "basic_score": 0.9346399304471651,
+      "file_name": "professional-car-towing-recovery-service-uae.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 92.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is a perfect match for the search query and prompt. It depicts a professional flatbed tow truck in a UAE setting (indicated by the 056 phone number and local architecture) carrying a luxury vehicle. The image is clear, well-composed, and free of digital watermarks.",
+      "file_name": "professional-car-towing-recovery-service-uae.jpg",
+      "caption": "A professional white Isuzu flatbed tow truck transporting a white luxury BMW coupe on a paved street in the UAE, with modern residential buildings in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional car recovery tow truck service",
+    "image_info": {
+      "url": "https://d2hucwwplm5rxi.cloudfront.net/wp-content/uploads/2021/10/12100525/car-recovery-service-dubai-body-a-121020210300-1024x640.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 776631,
+      "width": 1024,
+      "height": 640,
+      "total_pixels": 655360,
+      "basic_score": 0.9338361562398788,
+      "file_name": "car-towing-recovery-service-uae-lamborghini.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt. it depicts a professional car recovery service in a UAE city (identifiable by the architecture and the school bus). The high-end car (Lamborghini) on the flatbed adds to the professional context often associated with premium recovery services in the region.",
+      "file_name": "car-towing-recovery-service-uae-lamborghini.jpg",
+      "caption": "A professional flatbed tow truck transporting a lime green Lamborghini through a UAE city street, featuring modern skyscrapers and a yellow school bus in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional car recovery tow truck service",
+    "image_info": {
+      "url": "https://aljazeerahcarstowing.com/wp-content/uploads/2022/11/Car-Towing-Service-Dubai.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 92747,
+      "width": 1024,
+      "height": 768,
+      "total_pixels": 786432,
+      "basic_score": 0.9163048776813486,
+      "file_name": "professional-car-towing-recovery-service.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 92.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image clearly depicts a professional car recovery scenario with a tow truck lifting a damaged SUV on a highway. It is highly relevant to the towing service prompt, though it lacks specific UAE identifiers. The quality and composition are excellent with no visible watermarks.",
+      "file_name": "professional-car-towing-recovery-service.jpg",
+      "caption": "A professional tow truck lifting a silver SUV with front-end damage on a sunlit highway, illustrating car recovery and towing services.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional car recovery tow truck service",
+    "image_info": {
+      "url": "https://d2hucwwplm5rxi.cloudfront.net/wp-content/uploads/2021/10/07103306/car-recovery-dubai-cover-081020210320.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 179988,
+      "width": 1440,
+      "height": 625,
+      "total_pixels": 900000,
+      "basic_score": 0.8911181314536107,
+      "file_name": "car-recovery-tow-truck-uae.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 80.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image perfectly matches the search query, showing a professional tow truck service in a UAE setting, evidenced by the Arabic road signs. The clarity is good for web use, and there are no watermarks.",
+      "file_name": "car-recovery-tow-truck-uae.jpg",
+      "caption": "A professional white flatbed tow truck transporting a red Hyundai Veloster car in a UAE urban area, with visible Arabic road signs in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional towing company fleet",
+    "image_info": {
+      "url": "https://www.towingnearme.ae/_next/image?url=%2Fimages%2FIMG-20251017-WA0016.jpg&w=3840&q=75",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 175808,
+      "width": 1280,
+      "height": 960,
+      "total_pixels": 1228800,
+      "basic_score": 0.9297846589041125,
+      "file_name": "towing-company-dubai-flatbed-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is highly relevant, showing a professional flatbed tow truck in a setting that aligns with Dubai's urban environment. While it shows a single vehicle rather than a multi-truck fleet, the quality of the equipment and the premium vehicle being towed (an orange Land Rover) suggest a high-end service. The image is clear, well-lit, and free of distracting watermarks.",
+      "file_name": "towing-company-dubai-flatbed-truck.jpg",
+      "caption": "A professional white flatbed tow truck transporting a classic orange Land Rover Defender at a service center in Dubai, UAE.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional towing company fleet",
+    "image_info": {
+      "url": "https://perfectcarrecovery.com/wp-content/uploads/2024/10/latest11.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 195046,
+      "width": 1200,
+      "height": 720,
+      "total_pixels": 864000,
+      "basic_score": 0.9317836179520521,
+      "file_name": "professional-towing-service-dubai-uae-isuzu-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 92.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 91.0,
+      "explanation": "The image is highly relevant to the search query, showing a professional Isuzu flatbed tow truck in a UAE-style desert environment. The presence of a classic Porsche 911 on the bed highlights the professional nature of the service. Although it shows a single vehicle rather than a full fleet, it is an excellent representative image for a Dubai-based towing company. Clarity is high and there are no digital watermarks.",
+      "file_name": "professional-towing-service-dubai-uae-isuzu-truck.jpg",
+      "caption": "A professional white Isuzu flatbed tow truck transporting a classic maroon Porsche 911 on a desert highway in the UAE, featuring local contact numbers on the vehicle.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional towing company fleet",
+    "image_info": {
+      "url": "https://babarrecovery.com/wp-content/uploads/2024/12/Tow-Truck-Dubai.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 291342,
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "basic_score": 0.9189138365166784,
+      "file_name": "professional-towing-service-dubai-uae.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 92.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image accurately depicts a professional towing service in a Dubai-like setting, featuring a high-end sports car (Porsche) which aligns with the 'Dubai UAE' search query. While it shows a single vehicle rather than a 'fleet', the quality and context are highly relevant to the professional service aspect of the prompt.",
+      "file_name": "professional-towing-service-dubai-uae.jpg",
+      "caption": "A professional white flatbed tow truck transporting a sleek grey Porsche sports car through a modern residential neighborhood in Dubai, UAE.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Professional towing company fleet",
+    "image_info": {
+      "url": "https://trtrecoveryuae.com/wp-content/uploads/2025/07/Motorcycle-securely-loaded-on-tow-truck-in-Dubai-768x563.jpg.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 82208,
+      "width": 768,
+      "height": 563,
+      "total_pixels": 432384,
+      "basic_score": 0.8455525409598076,
+      "file_name": "towing-company-recovery-truck-dubai-uae.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 70.0,
+      "watermark_score": 100.0,
+      "overall_score": 80.0,
+      "explanation": "The image is highly relevant as it shows a branded recovery truck in Dubai, confirmed by the +971 phone number and local architecture. While it shows a single vehicle rather than a full 'fleet', it represents the service well. The resolution is slightly low, but the content is authentic and professional.",
+      "file_name": "towing-company-recovery-truck-dubai-uae.jpg",
+      "caption": "A professional branded tow truck from a Dubai recovery service transporting a motorcycle on a cobblestone road, with modern high-rise buildings and traditional UAE architecture in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Car accident recovery service",
+    "image_info": {
+      "url": "https://www.rapidassisttowing.com/wp-content/uploads/2025/05/crashed-car-loading-into-tow-truck-after-traffic-a-2025-03-13-03-21-42-utc-min-1024x684.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 134712,
+      "width": 1024,
+      "height": 684,
+      "total_pixels": 700416,
+      "basic_score": 0.9069880327677227,
+      "file_name": "car-accident-recovery-service-tow-truck.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is perfectly relevant to the query, showing a severely damaged car being transported on a recovery truck with emergency services in the background. The clarity is excellent and there are no watermarks.",
+      "file_name": "car-accident-recovery-service-tow-truck.jpg",
+      "caption": "A severely damaged silver sedan is loaded onto a yellow flatbed recovery truck following an accident, with a fire engine and emergency responders visible in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Car accident recovery service",
+    "image_info": {
+      "url": "https://www.hornwright.com/images/snippets/image[2717].2510261254122.jpeg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 78362,
+      "width": 743,
+      "height": 558,
+      "total_pixels": 414594,
+      "basic_score": 0.8299721683062787,
+      "file_name": "car-accident-towing-recovery-service.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is perfectly relevant to the query, showing a damaged vehicle being loaded onto a tow truck with police presence at the scene. The clarity is good for a real-life documentary-style photograph, and there are no watermarks.",
+      "file_name": "car-accident-towing-recovery-service.jpg",
+      "caption": "A damaged red car is being loaded onto a flatbed tow truck by a recovery worker at an accident scene while police officers look on.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Car accident recovery service",
+    "image_info": {
+      "url": "https://www.aaatowing.ca/wp-content/uploads/2021/09/AAA-Towing-Types-Of-Vehicle-Towing-And-Recovery-Services.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 101126,
+      "width": 730,
+      "height": 400,
+      "total_pixels": 292000,
+      "basic_score": 0.7911204707534717,
+      "file_name": "car-accident-recovery-towing-service.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 75.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is perfectly relevant to the search query, showing a blue car overturned on a sidewalk with a professional towing service truck (AAA Towing) in the background ready to recover the vehicle. The clarity is decent for a real-world incident photo, though it lacks the high resolution of professional stock photography.",
+      "file_name": "car-accident-recovery-towing-service.jpg",
+      "caption": "A blue sedan lying upside down on a sidewalk following an accident, with a white AAA Towing truck parked nearby to perform a recovery service.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Car accident recovery service",
+    "image_info": {
+      "url": "https://southerncraneandwrecker.com/wp-content/uploads/2024/08/12_Wrecker-Jacksonville-FL2.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 171675,
+      "width": 1200,
+      "height": 628,
+      "total_pixels": 753600,
+      "basic_score": 0.9129788272187596,
+      "file_name": "heavy-duty-machinery-accident-recovery.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image shows a heavy-duty recovery operation of a large piece of industrial machinery (a Terex Finlay) rather than a passenger car. However, it perfectly illustrates the concept of a recovery service in a dramatic and high-quality way. The lighting from the sunset adds a professional aesthetic.",
+      "file_name": "heavy-duty-machinery-accident-recovery.jpg",
+      "caption": "A heavy-duty recovery truck uses winches and cables to upright an overturned industrial crusher on the side of a highway at sunset.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]

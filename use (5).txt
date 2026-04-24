@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recovery Car UAE | 24/7 Car Recovery & Towing Services - Starting 50 AED</title>
+  <meta name="description" content="Professional car recovery and towing services across all UAE Emirates. 24/7 availability, fast response under 30 min, transparent pricing. Call +971507245242">
+  <meta name="keywords" content="car recovery UAE, towing service Dubai, flatbed tow truck, car transport UAE, recovery car, ونش سحب سيارات, ريكفري الإمارات">
+  <meta name="author" content="Recovery Car UAE">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Recovery Car UAE | 24/7 Car Recovery & Towing">
+  <meta property="og:description" content="Professional car recovery and towing services across all UAE Emirates. Call +971507245242">
+  <meta property="og:locale" content="en_AE">
+
+  <!-- Geo Tags -->
+  <meta name="geo.region" content="AE">
+  <meta name="geo.placename" content="United Arab Emirates">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Recovery Car UAE",
+    "description": "Professional car recovery and towing services across all UAE Emirates",
+    "telephone": "+971507245242",
+    "priceRange": "50-500 AED",
+    "areaServed": ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Umm Al Quwain", "Fujairah"]
+  }
+  </script>
+
+  <style>
+    /* CSS Reset & Base */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #ff6b35;
+      --primary-dark: #e55a2b;
+      --secondary: #1a1a2e;
+      --accent: #f7931e;
+      --white: #ffffff;
+      --gray-100: #f5f5f5;
+      --gray-200: #e5e5e5;
+      --gray-600: #666666;
+      --gray-800: #333333;
+      --shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      color: var(--gray-800);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; }
+    ul { list-style: none; }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* RTL Support */
+    [dir="rtl"] body { font-family: 'Segoe UI', Tahoma, sans-serif; }
+    [dir="rtl"] .text-right { text-align: right; }
+
+    /* Header */
+    .header {
+      background: var(--white);
+      box-shadow: var(--shadow);
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .logo-icon {
+      width: 45px;
+      height: 45px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+      color: var(--gray-800);
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover { color: var(--primary); }
+
+    .lang-toggle {
+      background: var(--secondary);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .lang-toggle:hover { background: var(--primary); }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* Hero Slider */
+    .hero {
+      margin-top: 70px;
+      position: relative;
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .hero-slider {
+      position: relative;
+      height: 100%;
+    }
+
+    .hero-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+
+    .hero-slide.active { opacity: 1; }
+
+    .hero-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(26,26,46,0.85), rgba(255,107,53,0.7));
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      color: white;
+      max-width: 700px;
+      padding: 0 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 4px 15px rgba(255,107,53,0.4);
+    }
+
+    .btn-secondary {
+      background: white;
+      color: var(--secondary);
+    }
+
+    .hero-nav {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+    }
+
+    .hero-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.5);
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .hero-dot.active { background: white; }
+
+    .hero-arrows {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 20px;
+      pointer-events: none;
+    }
+
+    .hero-arrow {
+      width: 50px;
+      height: 50px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      pointer-events: all;
+      font-size: 1.5rem;
+      transition: background 0.3s;
+    }
+
+    .hero-arrow:hover { background: var(--primary); color: white; }
+
+    /* Sections */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--secondary);
+      margin-bottom: 15px;
+    }
+
+    .section-title p {
+      color: var(--gray-600);
+      font-size: 1.1rem;
+    }
+
+    /* Services */
+    .services { background: var(--gray-100); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-icon {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 2rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--secondary);
+    }
+
+    .service-card p {
+      color: var(--gray-600);
+      font-size: 0.95rem;
+    }
+
+    /* Coverage */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .coverage-card {
+      background: linear-gradient(135deg, var(--secondary), #2d2d4a);
+      color: white;
+      padding: 30px 20px;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .coverage-card:hover { transform: scale(1.05); }
+
+    .coverage-card h3 { font-size: 1.4rem; margin-bottom: 10px; }
+
+    .coverage-card p { opacity: 0.8; font-size: 0.9rem; }
+
+    /* Why Choose Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .why-card {
+      text-align: center;
+      padding: 30px;
+    }
+
+    .why-icon {
+      width: 80px;
+      height: 80px;
+      background: var(--gray-100);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 2rem;
+    }
+
+    .why-card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--secondary);
+    }
+
+    .why-card p { color: var(--gray-600); }
+
+    /* Contact */
+    .contact { background: var(--secondary); color: white; }
+
+    .contact .section-title h2 { color: white; }
+    .contact .section-title p { color: rgba(255,255,255,0.8); }
+
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .contact-info { text-align: center; }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 25px;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+    }
+
+    .contact-icon {
+      width: 50px;
+      height: 50px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+
+    .contact-text h4 { font-size: 1rem; margin-bottom: 5px; }
+    .contact-text p { opacity: 0.8; }
+    .contact-text a { color: white; font-size: 1.1rem; font-weight: 600; }
+
+    .contact-form {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      color: var(--gray-800);
+    }
+
+    .form-group { margin-bottom: 20px; }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 15px;
+      border: 2px solid var(--gray-200);
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--primary);
+      color: white;
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .submit-btn:hover { background: var(--primary-dark); }
+
+    /* Footer */
+    .footer {
+      background: #0f0f1a;
+      color: white;
+      padding: 50px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand p {
+      margin-top: 15px;
+      opacity: 0.7;
+      line-height: 1.8;
+    }
+
+    .footer-col h4 {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      color: var(--primary);
+    }
+
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { opacity: 0.7; transition: opacity 0.3s; }
+    .footer-col ul li a:hover { opacity: 1; color: var(--primary); }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      opacity: 0.6;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.8rem;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      z-index: 999;
+      transition: transform 0.3s;
+    }
+
+    .whatsapp-btn:hover { transform: scale(1.1); }
+
+    /* Phone CTA */
+    .phone-cta {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background: var(--primary);
+      color: white;
+      padding: 15px 25px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      z-index: 999;
+      transition: transform 0.3s;
+    }
+
+    .phone-cta:hover { transform: scale(1.05); }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .mobile-menu-btn { display: block; }
+
+      .hero-content h1 { font-size: 2.2rem; }
+      .hero-content p { font-size: 1rem; }
+      .hero { height: 500px; }
+
+      .contact-wrapper { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; text-align: center; }
+
+      .phone-cta { padding: 12px 18px; font-size: 0.9rem; }
+      .phone-cta span { display: none; }
+    }
+
+    /* Mobile Menu */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 70px;
+      left: 0;
+      right: 0;
+      background: white;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+      z-index: 999;
+    }
+
+    .mobile-nav.active { display: block; }
+    .mobile-nav a {
+      display: block;
+      padding: 15px;
+      border-bottom: 1px solid var(--gray-200);
+      font-weight: 500;
+    }
+
+    /* RTL Adjustments */
+    [dir="rtl"] .whatsapp-btn { right: auto; left: 30px; }
+    [dir="rtl"] .phone-cta { left: auto; right: 30px; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#" class="logo">
+          <div class="logo-icon">RC</div>
+          <span>Recovery Car</span>
+        </a>
+
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#coverage">Coverage</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button class="lang-toggle" id="langToggle">EN / العربية</button>
+        </nav>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1920&q=80" alt="Car Recovery Service">
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <h1>24/7 Car Recovery & Towing Services</h1>
+            <p>Fast, reliable vehicle recovery across all UAE Emirates. Professional service with transparent pricing starting from 50 AED.</p>
+            <div class="hero-buttons">
+              <a href="tel:+971507245242" class="btn btn-primary">📞 Call Now</a>
+              <a href="https://wa.me/971507245242" class="btn btn-secondary" target="_blank">💬 WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1920&q=80" alt="Flatbed Towing">
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <h1>Professional Flatbed Towing</h1>
+            <p>Safe and secure transport for all vehicle types using modern flatbed trucks and specialized equipment.</p>
+            <div class="hero-buttons">
+              <a href="tel:+971507245242" class="btn btn-primary">📞 Call Now</a>
+              <a href="https://wa.me/971507245242" class="btn btn-secondary" target="_blank">💬 WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80" alt="Emergency Recovery">
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <h1>Emergency Response - Under 30 Min</h1>
+            <p>Average arrival time under 30 minutes across all UAE locations. We're always ready when you need us most.</p>
+            <div class="hero-buttons">
+              <a href="tel:+971507245242" class="btn btn-primary">📞 Call Now</a>
+              <a href="https://wa.me/971507245242" class="btn btn-secondary" target="_blank">💬 WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1920&q=80" alt="All Emirates Covered">
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <h1>All Emirates Covered</h1>
+            <p>Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Umm Al Quwain, and Fujairah - we serve you everywhere.</p>
+            <div class="hero-buttons">
+              <a href="tel:+971507245242" class="btn btn-primary">📞 Call Now</a>
+              <a href="https://wa.me/971507245242" class="btn btn-secondary" target="_blank">💬 WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Navigation -->
+    <div class="hero-arrows">
+      <button class="hero-arrow" id="prevSlide">❮</button>
+      <button class="hero-arrow" id="nextSlide">❯</button>
+    </div>
+
+    <div class="hero-nav" id="heroNav">
+      <div class="hero-dot active" data-slide="0"></div>
+      <div class="hero-dot" data-slide="1"></div>
+      <div class="hero-dot" data-slide="2"></div>
+      <div class="hero-dot" data-slide="3"></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Services</h2>
+        <p>Comprehensive vehicle recovery solutions for all situations</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🚛</div>
+          <h3>Towing Service</h3>
+          <p>Safe and secure towing for all vehicle types using modern flatbed and hook trucks.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚨</div>
+          <h3>Car Recovery</h3>
+          <p>Emergency vehicle recovery from accidents, breakdowns, or difficult locations.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔧</div>
+          <h3>Roadside Assistance</h3>
+          <p>Battery jump-start, tire change, fuel delivery, and lockout services.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💥</div>
+          <h3>Accident Recovery</h3>
+          <p>Professional accident scene clearing and vehicle transport to repair facilities.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🚗</div>
+          <h3>Vehicle Transport</h3>
+          <p>Long-distance vehicle transport between any UAE cities.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <h3>EV Recovery</h3>
+          <p>Specialized transport for electric and hybrid vehicles with proper handling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coverage Section -->
+  <section class="section" id="coverage">
+    <div class="container">
+      <div class="section-title">
+        <h2>Coverage Area</h2>
+        <p>Serving all Emirates across the United Arab Emirates</p>
+      </div>
+
+      <div class="coverage-grid">
+        <div class="coverage-card">
+          <h3>Dubai</h3>
+          <p>24/7 Service Available</p>
+        </div>
+        <div class="coverage-card">
+          <h3>Abu Dhabi</h3>
+          <p>24/7 Service Available</p>
+        </div>
+        <div class="coverage-card">
+          <h3>Sharjah</h3>
+          <p>24/7 Service Available</p>
+        </div>
+        <div class="coverage-card">
+          <h3>Ajman</h3>
+          <p>24/7 Service Available</p>
+        </div>
+        <div class="coverage-card">
+          <h3>Ras Al Khaimah</h3>
+          <p>24/7 Service Available</p>
+        </div>
+        <div class="coverage-card">
+          <h3>Umm Al Quwain</h3>
+          <p>24/7 Service Available</p>
+        </div>
+        <div class="coverage-card">
+          <h3>Fujairah</h3>
+          <p>24/7 Service Available</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" id="about" style="background: var(--gray-100);">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Us</h2>
+        <p>Your trusted partner in vehicle recovery</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">⚡</div>
+          <h3>Fast Response</h3>
+          <p>Average arrival in under 30 minutes across all UAE locations.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🕐</div>
+          <h3>24/7 Availability</h3>
+          <p>Round-the-clock service, 365 days a year including holidays.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">👨‍🔧</div>
+          <h3>Professional Team</h3>
+          <p>Trained operators with years of experience in vehicle recovery.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">💰</div>
+          <h3>Fair Pricing</h3>
+          <p>Transparent pricing with no hidden fees or surprises.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🔧</div>
+          <h3>Modern Equipment</h3>
+          <p>Latest recovery equipment and well-maintained fleet.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">🛡️</div>
+          <h3>Fully Insured</h3>
+          <p>Complete insurance coverage for your peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>We're here to help 24/7</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+              <h4>Phone</h4>
+              <a href="tel:+971507245242">+971 50 724 5242</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">💬</div>
+            <div class="contact-text">
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/971507245242" target="_blank">+971 50 724 5242</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div class="contact-text">
+              <h4>Working Hours</h4>
+              <p>24 Hours / 7 Days</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" name="name" required placeholder="Enter your name">
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required placeholder="+971 XX XXX XXXX">
+          </div>
+
+          <div class="form-group">
+            <label>Service Type</label>
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option value="Towing Service">Towing Service</option>
+              <option value="Car Recovery">Car Recovery</option>
+              <option value="Roadside Assistance">Roadside Assistance</option>
+              <option value="Accident Recovery">Accident Recovery</option>
+              <option value="Vehicle Transport">Vehicle Transport</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Your Location</label>
+            <input type="text" name="location" placeholder="Where are you located?">
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" placeholder="Describe your situation..."></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" style="color: white;">
+            <div class="logo-icon">RC</div>
+            <span>Recovery Car</span>
+          </a>
+          <p>Leading car recovery and towing service provider in UAE. Available 24/7 for all your vehicle recovery needs.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#coverage">Coverage</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Towing Service</a></li>
+            <li><a href="#">Car Recovery</a></li>
+            <li><a href="#">Roadside Assistance</a></li>
+            <li><a href="#">Vehicle Transport</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><a href="tel:+971507245242">📞 +971 50 724 5242</a></li>
+            <li><a href="https://wa.me/971507245242" target="_blank">💬 WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 Recovery Car UAE. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/971507245242" class="whatsapp-btn" target="_blank" title="WhatsApp">💬</a>
+
+  <!-- Phone CTA -->
+  <a href="tel:+971507245242" class="phone-cta">📞 <span>+971 50 724 5242</span></a>
+
+  <script>
+    // Language Toggle
+    const langToggle = document.getElementById('langToggle');
+    let currentLang = 'en';
+
+    const translations = {
+      en: {
+        home: 'Home',
+        services: 'Services',
+        coverage: 'Coverage',
+        about: 'About',
+        contact: 'Contact',
+        heroTitle1: '24/7 Car Recovery & Towing Services',
+        heroDesc1: 'Fast, reliable vehicle recovery across all UAE Emirates. Professional service with transparent pricing starting from 50 AED.',
+        heroTitle2: 'Professional Flatbed Towing',
+        heroDesc2: 'Safe and secure transport for all vehicle types using modern flatbed trucks and specialized equipment.',
+        heroTitle3: 'Emergency Response - Under 30 Min',
+        heroDesc3: 'Average arrival time under 30 minutes across all UAE locations. We\'re always ready when you need us most.',
+        heroTitle4: 'All Emirates Covered',
+        heroDesc4: 'Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Umm Al Quwain, and Fujairah - we serve you everywhere.',
+        callNow: 'Call Now',
+        whatsapp: 'WhatsApp',
+        servicesTitle: 'Our Services',
+        servicesSubtitle: 'Comprehensive vehicle recovery solutions for all situations',
+        coverageTitle: 'Coverage Area',
+        coverageSubtitle: 'Serving all Emirates across the United Arab Emirates',
+        whyTitle: 'Why Choose Us',
+        whySubtitle: 'Your trusted partner in vehicle recovery',
+        contactTitle: 'Contact Us',
+        contactSubtitle: "We're here to help 24/7",
+        phone: 'Phone',
+        workingHours: 'Working Hours',
+        hours247: '24 Hours / 7 Days',
+        yourName: 'Your Name',
+        phoneNumber: 'Phone Number',
+        serviceType: 'Service Type',
+        selectService: 'Select a service',
+        location: 'Your Location',
+        message: 'Message',
+        sendRequest: 'Send Request',
+        footerDesc: 'Leading car recovery and towing service provider in UAE. Available 24/7 for all your vehicle recovery needs.',
+        quickLinks: 'Quick Links',
+        ourServices: 'Our Services',
+        contactInfo: 'Contact Info',
+        rights: 'All Rights Reserved.',
+        service1Title: 'Towing Service',
+        service1Desc: 'Safe and secure towing for all vehicle types using modern flatbed and hook trucks.',
+        service2Title: 'Car Recovery',
+        service2Desc: 'Emergency vehicle recovery from accidents, breakdowns, or difficult locations.',
+        service3Title: 'Roadside Assistance',
+        service3Desc: 'Battery jump-start, tire change, fuel delivery, and lockout services.',
+        service4Title: 'Accident Recovery',
+        service4Desc: 'Professional accident scene clearing and vehicle transport to repair facilities.',
+        service5Title: 'Vehicle Transport',
+        service5Desc: 'Long-distance vehicle transport between any UAE cities.',
+        service6Title: 'EV Recovery',
+        service6Desc: 'Specialized transport for electric and hybrid vehicles with proper handling.',
+        why1Title: 'Fast Response',
+        why1Desc: 'Average arrival in under 30 minutes across all UAE locations.',
+        why2Title: '24/7 Availability',
+        why2Desc: 'Round-the-clock service, 365 days a year including holidays.',
+        why3Title: 'Professional Team',
+        why3Desc: 'Trained operators with years of experience in vehicle recovery.',
+        why4Title: 'Fair Pricing',
+        why4Desc: 'Transparent pricing with no hidden fees or surprises.',
+        why5Title: 'Modern Equipment',
+        why5Desc: 'Latest recovery equipment and well-maintained fleet.',
+        why6Title: 'Fully Insured',
+        why6Desc: 'Complete insurance coverage for your peace of mind.',
+        thankYou: 'Thank you! Redirecting to WhatsApp...'
+      },
+      ar: {
+        home: 'الرئيسية',
+        services: 'الخدمات',
+        coverage: 'التغطية',
+        about: 'من نحن',
+        contact: 'اتصل بنا',
+        heroTitle1: 'خدمات إنقاذ السيارات والسحب على مدار الساعة',
+        heroDesc1: 'إنقاذ سريع وموثوق للمركبات في جميع إمارات الإمارات. خدمة احترافية بأسعار شفافة تبدأ من 50 درهم.',
+        heroTitle2: 'سحب احترافي بشاحنات مسطحة',
+        heroDesc2: 'نقل آمن لجميع أنواع المركبات باستخدام شاحنات السحب المسطحة الحديثة والمعدات المتخصصة.',
+        heroTitle3: 'استجابة طوارئ - أقل من 30 دقيقة',
+        heroDesc3: 'متوسط وقت الوصول أقل من 30 دقيقة في جميع مواقع الإمارات. نحن مستعدون دائمًا عندما تحتاجنا أكثر.',
+        heroTitle4: 'تغطية جميع الإمارات',
+        heroDesc4: 'دبي، أبوظبي، الشارقة، عجمان، رأس الخيمة، أم القيوين، والفجيرة - نخدمك في كل مكان.',
+        callNow: 'اتصل الآن',
+        whatsapp: 'واتساب',
+        servicesTitle: 'خدماتنا',
+        servicesSubtitle: 'حلول شاملة لإنقاذ المركبات في جميع المواقف',
+        coverageTitle: 'منطقة التغطية',
+        coverageSubtitle: 'نخدم جميع إمارات الدولة',
+        whyTitle: 'لماذا تختارنا',
+        whySubtitle: 'شريكك الموثوق في إنقاذ المركبات',
+        contactTitle: 'اتصل بنا',
+        contactSubtitle: 'نحن هنا لمساعدتك على مدار الساعة',
+        phone: 'الهاتف',
+        workingHours: 'ساعات العمل',
+        hours247: '24 ساعة / 7 أيام',
+        yourName: 'اسمك',
+        phoneNumber: 'رقم الهاتف',
+        serviceType: 'نوع الخدمة',
+        selectService: 'اختر خدمة',
+        location: 'موقعك',
+        message: 'الرسالة',
+        sendRequest: 'إرسال الطلب',
+        footerDesc: 'مزود رائد لخدمات إنقاذ السيارات والسحب في الإمارات. متاح على مدار الساعة لجميع احتياجات إنقاذ المركبات الخاصة بك.',
+        quickLinks: 'روابط سريعة',
+        ourServices: 'خدماتنا',
+        contactInfo: 'معلومات الاتصال',
+        rights: 'جميع الحقوق محفوظة.',
+        service1Title: 'خدمة السحب',
+        service1Desc: 'سحب آمن لجميع أنواع المركبات باستخدام شاحنات السحب المسطحة والخطافية الحديثة.',
+        service2Title: 'إنقاذ السيارات',
+        service2Desc: 'إنقاذ طوارئ للمركبات من الحوادث أو الأعطال أو المواقع الصعبة.',
+        service3Title: 'المساعدة على الطريق',
+        service3Desc: 'بدء البطارية، تغيير الإطارات، توصيل الوقود، وخدمات فتح الأقفال.',
+        service4Title: 'إنقاذ الحوادث',
+        service4Desc: 'تنظيف مواقع الحوادث ونقل المركبات إلى مرافق الإصلاح.',
+        service5Title: 'نقل المركبات',
+        service5Desc: 'نقل المركبات لمسافات طويلة بين أي مدن في الإمارات.',
+        service6Title: 'إنقاذ السيارات الكهربائية',
+        service6Desc: 'نقل متخصص للسيارات الكهربائية والهجينة مع التعامل الصحيح.',
+        why1Title: 'استجابة سريعة',
+        why1Desc: 'متوسط وقت الوصول أقل من 30 دقيقة في جميع مواقع الإمارات.',
+        why2Title: 'متاح على مدار الساعة',
+        why2Desc: 'خدمة على مدار الساعة، 365 يومًا في السنة بما في ذلك العطلات.',
+        why3Title: 'فريق محترف',
+        why3Desc: 'مشغلون مدربون مع سنوات من الخبرة في إنقاذ المركبات.',
+        why4Title: 'أسعار عادلة',
+        why4Desc: 'تسعير شفاف بدون رسوم خفية أو مفاجآت.',
+        why5Title: 'معدات حديثة',
+        why5Desc: 'أحدث معدات الإنقاذ وأسطول جيد الصيانة.',
+        why6Title: 'مؤمن عليه بالكامل',
+        why6Desc: 'تغطية تأمينية كاملة لراحة بالك.',
+        thankYou: 'شكرًا لك! جاري التحويل إلى واتساب...'
+      }
+    };
+
+    function setLanguage(lang) {
+      const t = translations[lang];
+      currentLang = lang;
+
+      // Set direction
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      langToggle.textContent = lang === 'en' ? 'EN / العربية' : 'EN / عربي';
+
+      // Hero slides
+      const slides = document.querySelectorAll('.hero-slide');
+      const h1s = [
+        t.heroTitle1, t.heroTitle2, t.heroTitle3, t.heroTitle4
+      ];
+      const ps = [
+        t.heroDesc1, t.heroDesc2, t.heroDesc3, t.heroDesc4
+      ];
+      slides.forEach((slide, i) => {
+        slide.querySelector('h1').textContent = h1s[i];
+        slide.querySelector('p').textContent = ps[i];
+        slide.querySelectorAll('.btn span').forEach((span, j) => {
+          span.textContent = j === 0 ? t.callNow : t.whatsapp;
+        });
+      });
+
+      // Navigation
+      document.querySelectorAll('.nav-links a').forEach((link, i) => {
+        const keys = ['home', 'services', 'coverage', 'about', 'contact'];
+        link.textContent = t[keys[i]];
+      });
+      document.querySelectorAll('#mobileNav a').forEach((link, i) => {
+        const keys = ['home', 'services', 'coverage', 'about', 'contact'];
+        link.textContent = t[keys[i]];
+      });
+
+      // Section titles
+      document.querySelectorAll('.section-title h2')[0].textContent = t.servicesTitle;
+      document.querySelectorAll('.section-title p')[0].textContent = t.servicesSubtitle;
+      document.querySelectorAll('.section-title h2')[1].textContent = t.coverageTitle;
+      document.querySelectorAll('.section-title p')[1].textContent = t.coverageSubtitle;
+      document.querySelectorAll('.section-title h2')[2].textContent = t.whyTitle;
+      document.querySelectorAll('.section-title p')[2].textContent = t.whySubtitle;
+      document.querySelectorAll('.section-title h2')[3].textContent = t.contactTitle;
+      document.querySelectorAll('.section-title p')[3].textContent = t.contactSubtitle;
+
+      // Services
+      document.querySelectorAll('.service-card h3')[0].textContent = t.service1Title;
+      document.querySelectorAll('.service-card p')[0].textContent = t.service1Desc;
+      document.querySelectorAll('.service-card h3')[1].textContent = t.service2Title;
+      document.querySelectorAll('.service-card p')[1].textContent = t.service2Desc;
+      document.querySelectorAll('.service-card h3')[2].textContent = t.service3Title;
+      document.querySelectorAll('.service-card p')[2].textContent = t.service3Desc;
+      document.querySelectorAll('.service-card h3')[3].textContent = t.service4Title;
+      document.querySelectorAll('.service-card p')[3].textContent = t.service4Desc;
+      document.querySelectorAll('.service-card h3')[4].textContent = t.service5Title;
+      document.querySelectorAll('.service-card p')[4].textContent = t.service5Desc;
+      document.querySelectorAll('.service-card h3')[5].textContent = t.service6Title;
+      document.querySelectorAll('.service-card p')[5].textContent = t.service6Desc;
+
+      // Coverage cards
+      document.querySelectorAll('.coverage-card p').forEach(p => {
+        p.textContent = lang === 'ar' ? 'خدمة 24/7' : '24/7 Service Available';
+      });
+
+      // Why us
+      document.querySelectorAll('.why-card h3')[0].textContent = t.why1Title;
+      document.querySelectorAll('.why-card p')[0].textContent = t.why1Desc;
+      document.querySelectorAll('.why-card h3')[1].textContent = t.why2Title;
+      document.querySelectorAll('.why-card p')[1].textContent = t.why2Desc;
+      document.querySelectorAll('.why-card h3')[2].textContent = t.why3Title;
+      document.querySelectorAll('.why-card p')[2].textContent = t.why3Desc;
+      document.querySelectorAll('.why-card h3')[3].textContent = t.why4Title;
+      document.querySelectorAll('.why-card p')[3].textContent = t.why4Desc;
+      document.querySelectorAll('.why-card h3')[4].textContent = t.why5Title;
+      document.querySelectorAll('.why-card p')[4].textContent = t.why5Desc;
+      document.querySelectorAll('.why-card h3')[5].textContent = t.why6Title;
+      document.querySelectorAll('.why-card p')[5].textContent = t.why6Desc;
+
+      // Contact
+      document.querySelectorAll('.contact-text h4')[0].textContent = t.phone;
+      document.querySelectorAll('.contact-text h4')[1].textContent = t.whatsapp;
+      document.querySelectorAll('.contact-text h4')[2].textContent = t.workingHours;
+      document.querySelectorAll('.contact-text p')[0].textContent = t.hours247;
+
+      // Form labels
+      document.querySelectorAll('.form-group label')[0].textContent = t.yourName;
+      document.querySelectorAll('.form-group label')[1].textContent = t.phoneNumber;
+      document.querySelectorAll('.form-group label')[2].textContent = t.serviceType;
+      document.querySelectorAll('.form-group label')[3].textContent = t.location;
+      document.querySelectorAll('.form-group label')[4].textContent = t.message;
+      document.querySelector('.submit-btn').textContent = t.sendRequest;
+
+      // Select options
+      document.querySelector('.form-group select option').textContent = t.selectService;
+
+      // Footer
+      document.querySelector('.footer-brand p').textContent = t.footerDesc;
+      document.querySelectorAll('.footer-col h4')[0].textContent = t.quickLinks;
+      document.querySelectorAll('.footer-col h4')[1].textContent = t.ourServices;
+      document.querySelectorAll('.footer-col h4')[2].textContent = t.contactInfo;
+      document.querySelector('.footer-bottom p').innerHTML = '© 2024 Recovery Car UAE. ' + t.rights;
+    }
+
+    langToggle.addEventListener('click', () => {
+      setLanguage(currentLang === 'en' ? 'ar' : 'en');
+    });
+
+    // Hero Slider
+    const slides = document.querySelectorAll('.hero-slide');
+    const dots = document.querySelectorAll('.hero-dot');
+    const prevBtn = document.getElementById('prevSlide');
+    const nextBtn = document.getElementById('nextSlide');
+    let currentSlide = 0;
+    let autoSlideInterval;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active');
+        dots[i].classList.remove('active');
+      });
+      slides[index].classList.add('active');
+      dots[index].classList.add('active');
+      currentSlide = index;
+    }
+
+    function nextSlide() {
+      const next = (currentSlide + 1) % slides.length;
+      showSlide(next);
+    }
+
+    function prevSlide() {
+      const prev = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(prev);
+    }
+
+    function startAutoSlide() {
+      autoSlideInterval = setInterval(nextSlide, 6000);
+    }
+
+    function resetAutoSlide() {
+      clearInterval(autoSlideInterval);
+      startAutoSlide();
+    }
+
+    prevBtn.addEventListener('click', () => { prevSlide(); resetAutoSlide(); });
+    nextBtn.addEventListener('click', () => { nextSlide(); resetAutoSlide(); });
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => { showSlide(index); resetAutoSlide(); });
+    });
+
+    startAutoSlide();
+
+    // Mobile Menu
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileNav.classList.toggle('active');
+      mobileMenuBtn.textContent = mobileNav.classList.contains('active') ? '✕' : '☰';
+    });
+
+    // Close mobile menu when clicking a link
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('active');
+        mobileMenuBtn.textContent = '☰';
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Contact Form Handler
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(contactForm);
+      const name = formData.get('name');
+      const phone = formData.get('phone');
+      const service = formData.get('service');
+      const location = formData.get('location');
+      const message = formData.get('message');
+
+      // Create WhatsApp message
+      const whatsappMessage = `Hello Recovery Car!%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Service:* ${service}%0A*Location:* ${location}%0A*Message:* ${message}`;
+
+      // Open WhatsApp
+      window.open(`https://wa.me/971507245242?text=${whatsappMessage}`, '_blank');
+
+      // Show success message
+      alert(translations[currentLang].thankYou);
+      contactForm.reset();
+    });
+
+    // Header scroll effect
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('.header');
+      if (window.scrollY > 100) {
+        header.style.background = 'rgba(255,255,255,0.98)';
+      } else {
+        header.style.background = 'var(--white)';
+      }
+    });
+  </script>
+</body>
+</html>

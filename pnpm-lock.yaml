@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Recovery Car UAE | 24/7 Car Recovery & Towing Services - Starting 50 AED</title>
+  <meta name="title" content="Recovery Car UAE | 24/7 Car Recovery & Towing Services - Starting 50 AED" />
+  <meta name="description" content="Professional car recovery and towing services across all UAE Emirates. 24/7 availability, fast response, transparent pricing. Call +971507245242" />
+  <meta name="keywords" content="car recovery UAE, towing service Dubai, flatbed tow truck, car transport UAE, recovery car, ونش سحب سيارات, ريكفري الإمارات, سطحة دبي, ونش أبوظبي" />
+  <meta name="author" content="Recovery Car UAE" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://recoverycaruae.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://recoverycaruae.com/" />
+  <meta property="og:title" content="Recovery Car UAE | 24/7 Car Recovery & Towing Services" />
+  <meta property="og:description" content="Professional car recovery and towing services across all UAE Emirates. 24/7 availability, fast response. Call +971507245242" />
+  <meta property="og:image" content="https://recoverycaruae.com/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://recoverycaruae.com/" />
+  <meta property="twitter:title" content="Recovery Car UAE | 24/7 Car Recovery & Towing Services" />
+  <meta property="twitter:description" content="Professional car recovery and towing services across all UAE Emirates. 24/7 availability, fast response. Call +971507245242" />
+  <meta property="twitter:image" content="https://recoverycaruae.com/og-image.jpg" />
+
+  <!-- Geo Tags for Local SEO -->
+  <meta name="geo.region" content="AE" />
+  <meta name="geo.placename" content="United Arab Emirates" />
+  <meta name="geo.position" content="24.4539;54.3773" />
+  <meta name="ICBM" content="24.4539, 54.3773" />
+
+  <!-- Additional SEO -->
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Preconnect to external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Recovery Car UAE",
+    "description": "Professional car recovery and towing services across all UAE Emirates. 24/7 availability, fast response, transparent pricing starting from 50 AED.",
+    "url": "https://recoverycaruae.com",
+    "telephone": "+971507245242",
+    "email": "info@recoverycaruae.com",
+    "image": "https://recoverycaruae.com/og-image.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "AE"
+    },
+    "areaServed": [
+      {"@type": "State", "name": "Dubai"},
+      {"@type": "State", "name": "Abu Dhabi"},
+      {"@type": "State", "name": "Sharjah"},
+      {"@type": "State", "name": "Ajman"},
+      {"@type": "State", "name": "Ras Al Khaimah"},
+      {"@type": "State", "name": "Umm Al Quwain"},
+      {"@type": "State", "name": "Fujairah"}
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "priceRange": "50-500 AED",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "1250"
+    }
+  }
+  </script>
+  <script type="module" crossorigin src="./assets/index-DS_Ug3js.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dhd_0PQj.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
